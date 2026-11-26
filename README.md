@@ -1,12 +1,15 @@
-- 👋 Hi, I’m @BhavyaYadav1234
-- 👀 I’m interested in Cyber Security, AI, Machine Learning, and Full-Stack Development.
-- 🌱 I’m currently learning AI-powered Intrusion Detection Systems (IDS) and working with the MERN stack.
-- 💞️ I’m looking to collaborate on AI/ML projects, cybersecurity applications, and web development.
-- 📫 How to reach me: bhavya.yadav22@st.niituniversity.in or bhavyayadav3987@gmail.com 
-- 😄 Pronouns: She/Her
-- ⚡ Fun fact: My code works perfectly… until I show it to someone.
+# Hi, I'm Bhavya Yadav 👋
 
-<!---
-BhavyaYadav1234/BhavyaYadav1234 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+🔐 Cyber Security Analyst at Fluidech IT Services Pvt. Ltd.
+
+### About Me
+- 🛡️ Interested in Cyber Security and Ethical Hacking
+- 🤖 Exploring Artificial Intelligence & Machine Learning
+- 💻 Learning and building with Full-Stack Technologies
+- 🌱 Continuously expanding my knowledge through hands-on projects
+- 🤝 Open to collaboration and learning opportunities
+
+### Fun Fact
+⚡ My code works flawlessly until I present it to someone. I have countless ideas and I'm steadily turning them into reality, one project at a time!
+
+**Pronouns:** She/Her
